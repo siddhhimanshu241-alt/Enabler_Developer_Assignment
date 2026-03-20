@@ -1,0 +1,12 @@
+{
+  "name": "enabler",
+  "version": "1.0.0",
+  "description": "Packaging & Compliance Data Platform",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "backend": "cd backend && node index.js",
+    "frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev"
+  }
+}
